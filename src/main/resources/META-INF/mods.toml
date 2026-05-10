@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="CC0-1.0"
+issueTrackerURL="https://github.com/Azoneee/economymod/issues"
+
+[[mods]]
+modId="economymod"
+version="${version}"
+displayName="Economy Mod"
+logoFile="assets/economymod/icon.png"
+credits="Azoneee"
+authors="Azoneee"
+description='''
+A mod that adds an economy system. Mobs drop virtual money when killed.
+Features a trader NPC, daily missions, leveling system, and more.
+'''
+[[dependencies.economymod]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.economymod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

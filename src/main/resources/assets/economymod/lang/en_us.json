@@ -1,0 +1,11 @@
+{
+  "key.economymod.toggle_hud": "Toggle Mission HUD",
+  "category.economymod": "Economy Mod",
+  "rarity.economymod.common": "Common",
+  "rarity.economymod.uncommon": "Uncommon",
+  "rarity.economymod.rare": "Rare",
+  "rarity.economymod.very_rare": "Very Rare",
+  "rarity.economymod.epic": "Epic",
+  "rarity.economymod.legendary": "Legendary",
+  "rarity.economymod.mythic": "Mythic"
+}
